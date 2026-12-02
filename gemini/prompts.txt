@@ -1,0 +1,27 @@
+Khadar Basha: Gemini test-image generation request (10 independent scenes, no text labels, no collages).
+Purpose: Qualitative out-of-distribution evaluation of scene context preservation and small-object segmentation (evaluating tight 1.2x context crops vs medium 2.0x and wide 3.5x context margins).
+Focus: Diverse scene context scales, high-resolution full scenes with varying object scale hierarchies (tiny distant clocks, foreground vs distant chairs, distant vehicles in expansive streetscapes, and pedestrians in wide open spaces) to evaluate how context margins during training affect small-object detection on uncropped full scenes.
+Generated for qualitative post-selection evaluation; no ground-truth masks exist, so predicted class pixel shares are descriptive.
+
+01 Expansive contemporary airport departure lounge with vast floor-to-ceiling glass windows, scattered clusters of modular lounge chairs, a distant small circular wall clock mounted high on a terminal column, and travellers walking with luggage.
+02 Wide streetscape boulevard at golden hour with distant compact cars parked along tree-lined curbs, outdoor cafe chairs along wide sidewalks, pedestrians crossing, and a distant small municipal post clock.
+03 Grand multi-tier university library atrium with long study tables and wooden library chairs, students reading, expansive bookshelves, and a small traditional clock visible on the far mezzanine wall.
+04 Multi-lane urban highway intersection viewed from a wide perspective with multiple distant and mid-ground passenger cars, distant pedestrian walkways, and roadside infrastructure.
+05 Minimalist modern art gallery with vast polished concrete floors, a single sculptural lounge chair in the center, a distant small minimalist gallery clock on a distant white wall, and gallery visitors observing installations.
+06 Spacious hotel lobby and reception lounge with luxury velvet armchairs arranged around low tables, bellhops and guests moving, a decorative mantle clock on the concierge credenza, and cars visible through the porte-cochère driveway.
+07 Historic town square market viewed from a wide angle with scattered market stall chairs, shoppers browsing, a vintage delivery car parked at the square edge, and a historic tower clock in the distant background.
+08 Open-plan industrial loft living space with expansive exposed brick walls, vintage leather lounge chairs, a person working at a standing desk, a small industrial wall clock, and city street parking visible through loft windows.
+09 Rooftop terrace restaurant overlooking an expansive city skyline with outdoor dining chairs and tables, patrons enjoying sunset, distant miniature skyline vehicular traffic, and an illuminated rooftop digital clock.
+10 Expansive underground transit station platform with rows of metal waiting bench chairs, passengers waiting for trains, and a double-sided hanging train schedule clock suspended from high structural beams.
+
+Notes on what each image shows:
+Image 01: matches its prompt. An airport lounge with tall glass windows, groups of lounge chairs, two travellers with luggage and a small clock hanging far down the hall.
+Image 02: matches its prompt (image made again on 27 Nov from the same prompt).
+Image 03: matches its prompt (image made again on 27 Nov from the same prompt).
+Image 04: matches its prompt; people on the walkways are only tiny specks (image made again on 27 Nov from the same prompt).
+Image 05: matches its prompt. A large gallery with a concrete floor, one lounge chair in the centre, a few visitors and a small clock high on the far wall.
+Image 06: does not match its prompt. An illustrated garden porch with a large bracket wall clock, a wicker rocking chair with a sleeping cat, potted flowers and a woman in a blue dress at the railing; no hotel lobby, armchairs, staff or cars.
+Image 07: does not match its prompt. A watercolour porch where a woman reads in a wicker armchair beside a second wicker chair, with a wall clock and a dark vintage car parked by the garden; no town square, stalls or tower clock.
+Image 08: partly matches its prompt. A concrete walled loft with a black tufted leather lounge chair and footstool, a large wall clock and a woman at a tall window looking at city buildings; no brick walls, no standing desk and no street parking in view.
+Image 09: does not match its prompt. A cubist style painting of a man holding a large clock, a vintage car and an armchair floating above the car; no rooftop restaurant, diners or skyline traffic.
+Image 10: partly matches its prompt. A dim subway platform with one woman seated on a row of orange seats and one hanging digital clock showing 22:38; no metal benches, no group of passengers, and the clock is not double sided.
